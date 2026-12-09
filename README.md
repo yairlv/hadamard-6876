@@ -4,6 +4,7 @@
 
 - SHA-256 of the uncompressed text: `a9f67047a301ba31ee78ad3d420bdf3a8e23a536dc9914403a182d30119d9708`
 - To check it: `python3 verify.py` (Python 3.10 or later, standard library only, under a minute). The script tests all 23,636,250 pairs of rows, then rebuilds the matrix from the base in `base-95.json` and compares it with the file.
+- DOI of the matrix file: [10.5281/zenodo.24990858](https://doi.org/10.5281/zenodo.24990858) (Zenodo).
 
 ## Is the order new?
 
@@ -49,6 +50,12 @@ Building such a matrix from a base on Z_2 × Z_m by a fixed substitution is, as 
 | `border-36.json` | the 36 border rows and columns in compressed form |
 | `verify.py` | the two checks described above |
 | `SHA256SUMS` | hashes of the files above |
+| `LICENSE-DATA.txt`, `LICENSE-CODE.txt` | the licences, see below |
+
+## Licence
+
+- The matrix, the base, the border and the text of this page: Creative Commons Attribution 4.0 International (CC BY 4.0), in `LICENSE-DATA.txt`. To give credit, name Yair Lavi and cite the DOI above.
+- `verify.py`: MIT licence, in `LICENSE-CODE.txt`.
 
 ## Author
 
